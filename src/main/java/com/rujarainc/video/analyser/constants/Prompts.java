@@ -95,6 +95,7 @@ public class Prompts {
             
             ---
             
+            
             ## 🧾 Output Format
             
             Output a **JSON array**, sorted by ascending timestamp.
